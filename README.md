@@ -1,6 +1,6 @@
 # Übersicht Chemie-Animationen und Lupen-Codes
 
-Nov 17, 2026 · @Nils Ullenboom
+Dec 17, 2026 · @Nils Ullenboom
 
 ## Animationen mit Lupe
 
@@ -20,6 +20,16 @@ Nov 17, 2026 · @Nils Ullenboom
 | --- | --- | --- |
 | Cracken von Alkanen | Q2 · Alkane | [öffnen](https://herrullenboom.github.io/Chemie/animationen/cracken-von-alkanen.html) |
 | Aggregatzustände | Teilchenmodell, Temperatur und Druck | [öffnen](https://herrullenboom.github.io/Chemie/animationen/aggregatzustaende.html) |
+
+## Aufgaben zu den Animationen
+
+Ohne Passwort erreichbar: über den Button in der Kachel der Landing Page oder direkt über den Link (QR-Code).
+
+| Aufgabe | Gehört zu | Variante | Link |
+| --- | --- | --- | --- |
+| Bildkarten sortieren | Radikalische Polymerisation | Auswahl ★ / ★★ (für den QR-Code) | [öffnen](https://herrullenboom.github.io/Chemie/animationen/radikalische-polymerisation-karten.html) |
+| Bildkarten sortieren | Radikalische Polymerisation | ★ Bildpaare direkt | [öffnen](https://herrullenboom.github.io/Chemie/animationen/radikalische-polymerisation-karten.html#1) |
+| Bildkarten sortieren | Radikalische Polymerisation | ★★ Einzelbilder direkt | [öffnen](https://herrullenboom.github.io/Chemie/animationen/radikalische-polymerisation-karten.html#2) |
 
 ## Passwörter Landing Page (GitHub)
 
